@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Eurovision Points Prediction</title>
+    <style>
+        label {
+            display: inline-block;
+            width: 120px;
+        }
+        input[type="number"] {
+            width: 180px;
+        }
+        .hint {
+            font-size: 0.85em;
+            color: #888;
+            margin-left: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Predict Eurovision Points</h2>
+    <form method="post">
+        <label for="acousticness">Acousticness:</label>
+        <input type="number" step="any" min="0" max="1" name="acousticness" required>
+        <span class="hint">(0 to 1)</span><br>
+
+        <label for="danceability">Danceability:</label>
+        <input type="number" step="any" min="0" max="1" name="danceability" required>
+        <span class="hint">(0 to 1)</span><br>
+
+        <label for="tempo">Tempo:</label>
+        <input type="number" step="any" min="50" max="250" name="tempo" required>
+        <span class="hint">(e.g., 50 to 250)</span><br>
+
+        <label for="speechiness">Speechiness:</label>
+        <input type="number" step="any" min="0" max="1" name="speechiness" required>
+        <span class="hint">(0 to 1)</span><br>
+
+        <label for="valence">Valence:</label>
+        <input type="number" step="any" min="0" max="1" name="valence" required>
+        <span class="hint">(0 to 1)</span><br>
+
+        <input type="submit" value="Predict">
+    </form>
+</body>
+</html>
